@@ -1,0 +1,44 @@
+/* ===============================
+   Portfolio Section
+================================= */
+
+.portfolio {
+  padding: 80px 20px;
+  background: #f8f9fa;
+  text-align: center;
+}
+
+.portfolio h2 {
+  font-size: 42px;
+  margin-bottom: 50px;
+}
+
+.portfolio-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.portfolio-card {
+  width: 320px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-10px);
+}
+
+.portfolio-card h3 {
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+.portfolio-card p {
+  color: #555;
+  line-height: 1.6;
+}
