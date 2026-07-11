@@ -1,24 +1,20 @@
-import "../style/hero.css";
+﻿import "../style/hero.css";
 import heroImage from "../assets/hero.png";
 
 function Hero() {
   return (
-    <section className="hero" data-aos="fade-up">
-
+    <section className="hero">
       <div className="hero-content">
-        <h1>Grow Your Business Digitally</h1>
-
+        <h1>Grow your business with digital solutions</h1>
         <p>
-          We build modern websites, SEO strategies and digital marketing.
+          We create responsive websites, smart marketing, and SEO strategies that help brands thrive online.
         </p>
-
-        <button>Get Free Quote</button>
+        <button>Get Started</button>
       </div>
 
       <div className="hero-image">
-        <img src={heroImage} alt="Digital Agency" />
+        <img src={heroImage} alt="Digital marketing illustration" />
       </div>
-
     </section>
   );
 }
